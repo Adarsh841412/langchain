@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Database
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (agar frontend bhi hai)
+node_modules/
+
+# OS files
+.DS_Store
+
+# Cache
+.cache/
+
+# AI / ML models (VERY IMPORTANT 🔥)
+*.pt
+*.pth
+*.bin
+*.onnx
+*.h5
+
+# Large files
+*.zip
+*.tar
+*.gz
+*.mp4
+*.pdf
